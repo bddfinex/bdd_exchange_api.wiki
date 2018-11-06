@@ -70,7 +70,7 @@
 * Example:
 ``````
 # Request
-GET https://api.bddfinex.com/market/trades?market=ETHUSDT&limit=20
+GET https://api.bddfinex.com/market/deals?market=ETHUSDT&limit=20
 # Response
 {
   "status": 0,
