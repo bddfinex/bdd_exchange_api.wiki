@@ -32,7 +32,7 @@
 <td align="left">market</td>
 <td align="left">String</td>
 <td align="left">Yes</td>
-<td align="left">See <API invocation description·market></td>
+<td align="left">See &lt;API invocation description·market&gt;</td>
 </tr>
 <tr>
 <td align="left">side</td>
